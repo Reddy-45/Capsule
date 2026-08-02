@@ -1,0 +1,21 @@
+{
+  "id": "9a65d8bf",
+  "title": "My Awesome Document",
+  "sourceType": "Markdown",
+  "extractedAt": "2026-07-02T11:18:56.727Z",
+  "wordCount": 11,
+  "characterCount": 60,
+  "metadata": {
+    "title": "My Awesome Document",
+    "format": "text",
+    "source": "C:\\Users\\deven\\Desktop\\react\\server\\uploads\\b113e75d-2da.md",
+    "originalName": "test.md",
+    "fileSize": 60
+  },
+  "content": "# My Awesome Document\r\n\r\nThis is the content of my document.",
+  "messages": null,
+  "summary": null,
+  "tags": [
+    "text"
+  ]
+}

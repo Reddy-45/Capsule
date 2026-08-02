@@ -1,0 +1,23 @@
+{
+  "id": "128b1b05",
+  "title": "24bc1736-ccd",
+  "sourceType": "PDF Document",
+  "extractedAt": "2026-07-02T16:19:56.556Z",
+  "wordCount": 505,
+  "characterCount": 3893,
+  "metadata": {
+    "title": "24bc1736-ccd",
+    "author": "Un-named",
+    "pages": 1,
+    "format": "pdf",
+    "source": "C:\\Users\\deven\\Desktop\\react\\server\\uploads\\24bc1736-ccd.pdf",
+    "originalName": "Devendra_Reddy_Walmart_Resume.pdf",
+    "fileSize": 161690
+  },
+  "content": "\n\nVairala Devendra Reddy \nGuntur, Andhra Pradesh  |  devendrareddyvajrala@gmail.com  |  +91 81435 52045  |  LinkedIn  |  GitHub \nOBJECTIVE \nComputer Science undergraduate at KL University (Batch 2027) with hands-on experience building distributed monitoring systems, \nAI/ML-integrated  backends,  and RBAC-secured  observability  pipelines designed  to  scale.  Independently  shipped  production \nsystems  integrating  LLM  APIs;  concurrent  code  running 5×  faster than  naive  approaches;  lifted  API  uptime  from  ~94%  to 99%+. \nEager to augment Walmart Marketplace DS AI solutions and explore scientific approaches that drive measurable revenue impact. \nEDUCATION \nKL University — B.Tech, Computer Science Engineering Aug 2023 – May 2027 \nCGPA: 9.32 / 10 \nCoursework: DSA, OS, Distributed Systems, Computer Networks, DBMS, OOP \nWORK EXPERIENCE \nPython Fullstack Developer Intern July 2025 – September 2025 \nEduSkills Academy (AICTE–NEAT Cell) Remote \n• Built and owned REST APIs end-to-end in Django and Flask — schema design, JWT/RBAC authentication, deployment, and \nmonitoring — across 10+ endpoints serving concurrent users with sub-200ms average response time. \n• Owned the full backend feature lifecycle: system design, unit & integration tests, CI/CD via GitHub Actions, and post-\ndeployment observability; lifted API uptime from ~94% to 99%+. \nPROJECTS \nDistributed Real-Time Device Monitoring & Alerting System | Demo \n• Built a distributed, high-availability monitoring system for 50+ remote devices using Firebase Realtime Database as a \nPrometheus-equivalent scrape pipeline; achieved <500ms latency across all clients simultaneously with near-zero consistency \nfailures after resolving multi-client synchronisation conflicts. \n• Designed a 3-tier RBAC system (admin, operator, viewer) with centralised command dispatch and complete audit-log \ntraceability — enterprise-grade access-control logic aligned with large-scale distributed systems. \nAI-Integrated Code Analysis Platform | Live Demo | GitHub \n• Designed a scalable Flask service integrating Groq and OpenAI LLM APIs for automated real-time code analysis; \nengineered the request pipeline for concurrent multi-user load with <2s end-to-end latency using rate limiting, Gunicorn \nmulti-worker config, and async-safe input validation. \n• Architected a service-oriented backend with modular separation of concerns, secrets management, and persistent structured \nlogging; reduced manual code-review effort by ~70%; currently live on Render (AWS-equivalent) serving real traffic. \nHigh-Performance Multithreaded Network Scanner | GitHub \n• Wrote a concurrent Python tool from scratch using multithreading and carefully chosen data structures to process 500+ \nnetwork queries/min — 5× faster than the sequential baseline. \n• Implemented DNS resolution, permutation-based enumeration, wildcard detection, and exports to structured JSON/CSV for \ndownstream SIEM and alerting pipelines — mirroring data-pipeline patterns used in large-scale distributed systems. \nTECHNICAL SKILLS \nLanguages: Python (Advanced), Java, C, Bash \nAI / ML & APIs: OpenAI API, Groq LLM API, AI/ML API Integration, Prompt Engineering \nDistributed Systems: Microservices, SOA, Distributed Systems Design, SOLID Principles, OOP, Design Patterns \nBackend & APIs: Django, Flask, REST API Design, JWT, OAuth 2.0, RBAC, Multithreading, Concurrency \nMonitoring: Prometheus, Grafana, AWS CloudWatch, Structured Logging, Firebase Realtime Monitoring \nCloud & DevOps: AWS (EC2, S3, IAM, Lambda), Docker, GitHub Actions CI/CD, Gunicorn, Postman \nDatabases: MySQL, Firebase Realtime Database, SQL query optimisation \nDSA: Arrays, Linked Lists, Trees, Graphs, Hash Maps, DP, Greedy, Sorting & Searching \nCERTIFICATIONS \nAWS Certified Cloud Practitioner (AWS CCP) April 2026 – April 2029 \nAmazon Web Services | Validation ID: ca947dd20af841d1bde04ea78cd2fc85 ",
+  "messages": null,
+  "summary": null,
+  "tags": [
+    "pdf"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "id": "0a3239a3",
+  "title": "Untitled Capsule",
+  "sourceType": "Text File",
+  "extractedAt": "2026-07-02T11:13:48.915Z",
+  "wordCount": 112,
+  "characterCount": 797,
+  "metadata": {
+    "format": "ai-chat-structured",
+    "source_type": "AI Chat (Structured)",
+    "originalName": "chat_test.txt",
+    "fileSize": 765
+  },
+  "content": "**assistant**: Conversation Export\n=========================\n\n**user**: What is quantum computing?\n\n**assistant**: Quantum computing uses qubits instead of classical bits. Qubits can exist in superposition states, allowing quantum computers to solve certain problems much faster than classical computers.\n\n**user**: Can you give me an example?\n\n**assistant**: Sure! Shor's algorithm for factoring large numbers is a famous example. It can break RSA encryption if a large enough quantum computer is built.\n\n**user**: What are the main challenges?\n\n**assistant**: The main challenges are:\n1. Decoherence - qubits lose their quantum state quickly\r\n2. Error correction - quantum error correction requires many physical qubits\r\n3. Temperature - most quantum computers need to be kept near absolute zero",
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "Conversation Export\n========================="
+    },
+    {
+      "role": "user",
+      "content": "What is quantum computing?"
+    },
+    {
+      "role": "assistant",
+      "content": "Quantum computing uses qubits instead of classical bits. Qubits can exist in superposition states, allowing quantum computers to solve certain problems much faster than classical computers."
+    },
+    {
+      "role": "user",
+      "content": "Can you give me an example?"
+    },
+    {
+      "role": "assistant",
+      "content": "Sure! Shor's algorithm for factoring large numbers is a famous example. It can break RSA encryption if a large enough quantum computer is built."
+    },
+    {
+      "role": "user",
+      "content": "What are the main challenges?"
+    },
+    {
+      "role": "assistant",
+      "content": "The main challenges are:\n1. Decoherence - qubits lose their quantum state quickly\r\n2. Error correction - quantum error correction requires many physical qubits\r\n3. Temperature - most quantum computers need to be kept near absolute zero"
+    }
+  ],
+  "summary": null,
+  "tags": [
+    "ai-chat-structured"
+  ]
+}

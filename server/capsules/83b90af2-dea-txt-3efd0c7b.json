@@ -1,0 +1,21 @@
+{
+  "id": "3efd0c7b",
+  "title": "83b90af2-dea.txt",
+  "sourceType": "Text File",
+  "extractedAt": "2026-07-02T11:13:21.567Z",
+  "wordCount": 91,
+  "characterCount": 590,
+  "metadata": {
+    "title": "83b90af2-dea.txt",
+    "format": "text",
+    "source": "C:\\Users\\deven\\Desktop\\react\\server\\uploads\\83b90af2-dea.txt",
+    "originalName": "test.txt",
+    "fileSize": 590
+  },
+  "content": "# Test Document\r\n\r\nThis is a test document for CapsuleForge.\r\n\r\n## Key Points\r\n- CapsuleForge converts documents into portable capsules\r\n- Supports PDF, DOCX, TXT, MD, JSON, HTML\r\n- AI Chat exports from ChatGPT, Claude, Gemini are auto-detected\r\n- Grok API integration for summarization and Q&A\r\n\r\n## Technical Details\r\nThe system uses:\r\n1. pdf-parse for PDF extraction\r\n2. mammoth for DOCX extraction\r\n3. Custom AI chat parsers for various export formats\r\n4. x.ai (Grok) API for AI-powered features\r\n\r\nThis file should be successfully converted into both Markdown and JSON capsule files.\r\n",
+  "messages": null,
+  "summary": null,
+  "tags": [
+    "text"
+  ]
+}

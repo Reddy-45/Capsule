@@ -1,0 +1,5 @@
+You: What is quantum computing?
+ChatGPT: Quantum computing uses qubits instead of classical bits.
+
+You: Give me an example.
+ChatGPT: Shor's algorithm for factoring large numbers is a famous example.

@@ -1,0 +1,37 @@
+{
+  "id": "b1c698ff",
+  "title": "Untitled Capsule",
+  "sourceType": "AI Chat Export",
+  "extractedAt": "2026-07-02T11:15:44.414Z",
+  "wordCount": 30,
+  "characterCount": 222,
+  "metadata": {
+    "format": "ai-chat-structured",
+    "source_type": "AI Chat (Structured)",
+    "originalName": "chat.txt",
+    "fileSize": 202
+  },
+  "content": "**user**: What is quantum computing?\n\n**assistant**: Quantum computing uses qubits instead of classical bits.\n\n**user**: Give me an example.\n\n**assistant**: Shor's algorithm for factoring large numbers is a famous example.",
+  "messages": [
+    {
+      "role": "user",
+      "content": "What is quantum computing?"
+    },
+    {
+      "role": "assistant",
+      "content": "Quantum computing uses qubits instead of classical bits."
+    },
+    {
+      "role": "user",
+      "content": "Give me an example."
+    },
+    {
+      "role": "assistant",
+      "content": "Shor's algorithm for factoring large numbers is a famous example."
+    }
+  ],
+  "summary": null,
+  "tags": [
+    "ai-chat-structured"
+  ]
+}
